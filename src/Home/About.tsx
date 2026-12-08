@@ -35,6 +35,12 @@ function About() {
   of my undergraduate research with Dr. Steven Rayan at the Univerity of
   Saskatchewan, I developed the basics of a framework for quantum computing in
   terms of topological quantum field theories, using parallel transport.
+  I am currently working on upgrading this framework to a moduli theory of quantum circuits by
+  adapting my doctoral research in moduli stacks of flat connections to branched manifolds
+  and similar structures.
+  Here is a link to a description of <a href="/MahmudAzam_Research_Statement_QC.pdf">
+    this program
+  </a>.
   </p>
 
   <p>
